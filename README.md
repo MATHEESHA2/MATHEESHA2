@@ -69,7 +69,7 @@
 ### 📬 Let's Connect
 
 <p align="left">
-  <a href="mailto:matheeshagp1@gmail.com"><img src="https://img.shields.io/badge/Email-matheeshagp1@gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:matheeshagp2@gmail.com"><img src="https://img.shields.io/badge/Email-matheeshagp1@gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/matheesha-gamage" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
   <a href="https://web.facebook.com/profile.php?id=61557602693339" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white"/></a>
   <a href="https://www.instagram.com/matheeshagp" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white"/></a>
